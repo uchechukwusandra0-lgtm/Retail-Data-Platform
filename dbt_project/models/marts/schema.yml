@@ -1,0 +1,34 @@
+version: 2
+
+models:
+  - name: dim_customer
+    columns:
+      - name: customer_key
+        tests: [unique, not_null]
+
+  - name: dim_products
+    columns:
+      - name: product_key
+        tests: [unique, not_null]
+
+  - name: fact_order_items
+    columns:
+      - name: order_item_id
+        tests: [unique, not_null]
+      - name: order_key
+        tests:
+          - relationships:
+              to: ref('fact_orders')
+              field: order_key
+      - name: product_key
+        tests:
+          - relationships:
+              to: ref('dim_products')
+              field: product_key
+
+  - name: fact_orders
+    columns:
+      - name: status
+        tests:
+          - accepted_values:
+              values: ['pending', 'processing', 'shipped', 'completed', 'complete', 'cancelled', 'refunded']

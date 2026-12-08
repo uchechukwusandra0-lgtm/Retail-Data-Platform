@@ -5,7 +5,7 @@ select
     quantity,
     unit_price,
     coalesce(discount_pct, 0) as discount_pct,
-    quantity * unit_price::numeric * (1 - coalesce(discount_pct, 0)) as line_total,
+    quantity * unit_price::numeric * (1 - coalesce(discount_pct, 0) / 100.0) as line_total,
     updated_at
 from {{ source('raw', 'order_items') }}
 where quantity > 0
