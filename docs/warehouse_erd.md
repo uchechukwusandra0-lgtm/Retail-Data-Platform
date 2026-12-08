@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 ## Table `dim_customer`
 
 ### Columns
