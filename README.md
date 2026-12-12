@@ -181,16 +181,24 @@ dbt build
 dbt test
 
 # 4. SQL Analysis
-# Run queries in sql/analysis_queries.sql in Supabase SQL Editor
+ Run queries in sql/analysis_queries.sql in Supabase SQL Editor
 
 ## Project Structure
+
+```text
 retail-data-platform/
 ├── README.md
+├── .env.example
+├── .gitignore
+├── requirement.txt
+├── watermark.json
 ├── docs/
+│   ├── architecture.png
 │   ├── warehouse_erd.md
-│   └── architecture.png
+│   ├── data_quality.md
+│   └── run_history.md
 ├── sql/
-│   ├── warehouse_ddl.sql
+│   ├── staging.sql
 │   └── analysis_queries.sql
 ├── src/
 │   ├── config.py
@@ -207,3 +215,5 @@ retail-data-platform/
 │   ├── seeds/
 │   └── tests/
 └── logs/
+```
+
