@@ -1,6 +1,9 @@
 ## Table `dim_customer`
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> a62510c3624c62cc4e3b60049156da25144efe85
 ### Columns
 
 | Name | Type | Constraints |
@@ -32,7 +35,10 @@
 
 ### Columns
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> a62510c3624c62cc4e3b60049156da25144efe85
 | Name | Type | Constraints |
 |------|------|-------------|
 | `address_key` | `text` |  Nullable |
