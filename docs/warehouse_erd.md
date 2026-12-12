@@ -1,6 +1,6 @@
 ## Table `dim_customer`
 
-<<<<<<< HEAD
+
 ### Columns
 
 | Name | Type | Constraints |
@@ -32,8 +32,7 @@
 
 ### Columns
 
-=======
->>>>>>> 72a750263aa03b36b6a8f355bc004a35d9f7b647
+
 | Name | Type | Constraints |
 |------|------|-------------|
 | `address_key` | `text` |  Nullable |
